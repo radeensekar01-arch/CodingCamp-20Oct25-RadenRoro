@@ -1,0 +1,186 @@
+/* reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'poppins', sans-serif;
+    line-height: 1.6;
+    background-color: white;
+    color: black;
+}
+
+/* navbar */
+header{
+    background-color: black;
+    padding: 20px;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding-left: 25cm;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar a:hover{
+    color: lightpink;
+}
+
+.navbar.active {
+    border-bottom: 2px solid lightpink;
+}
+
+/* Banner */
+.banner {
+    text-align: center;
+    background: linear-gradient(to right, #edbec5, rgb(224, 247, 255));
+    color: rgb(0, 0, 0);
+    padding: 278px 20px;
+}
+
+.banner h1{
+    font-size: 20m;
+    margin-bottom: 10px;
+}
+
+/* Profil */
+.ourprofil {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: rgb(210, 253, 255);
+    padding: 305px 20px; 
+}
+
+.ourprofil h2 {
+    margin-bottom: 30px;
+    font-size: 1.5em;
+    color: rgb(255, 181, 192);
+} 
+
+/* Tampilan form */
+.contact h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: black;
+}
+
+form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Label dan field */
+label {
+  display: block;
+  font-weight: 500;
+  margin-top: 15px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 5px;
+  border: 1px solid lightpink;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+/* Efek fokus */
+input:focus,
+textarea:focus {
+  border-color: lightcoral;
+  box-shadow: 0 0 5px rgba(255, 143, 177, 0.5);
+  outline: none;
+}
+
+/* Bagian Jenis Kelamin */
+.gender-group {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.gender-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  color: black;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Tombol Submit*/
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #ffb6c1, #ff8fb1);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff94b5, #ff6fa0);
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* Tampilan hasil output */
+#output {
+  max-width: 400px;
+  margin: 25px auto;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  color: black;
+  line-height: 1.6;
+}
+
+#output p {
+  margin: 8px 0;
+}
+
+#output strong {
+  color: #e0568b;
+}
+/* footer */
+footer {
+    background-color: black;
+    padding: 30px;
+}
